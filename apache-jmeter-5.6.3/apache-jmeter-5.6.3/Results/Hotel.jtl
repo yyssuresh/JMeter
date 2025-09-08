@@ -1,0 +1,13 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1754880611127,2268,Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,5462,509,1,1,null,0,93,1956
+1754880611217,2268,https://adactinhotelapp.com/index.php,200,OK,Thread Group 1-1,text,true,,5462,509,1,1,https://adactinhotelapp.com/index.php,2257,0,1956
+1754880613493,1592,Login,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,15398,1244,1,1,null,0,14496,653
+1754880627989,1592,https://adactinhotelapp.com/index.php,200,OK,Thread Group 1-1,text,true,,15398,1244,1,1,https://adactinhotelapp.com/SearchHotel.php,1272,0,653
+1754880627989,1272,https://adactinhotelapp.com/index.php-0,302,Found,Thread Group 1-1,text,true,,5594,628,1,1,https://adactinhotelapp.com/index.php,1272,0,653
+1754880629269,312,https://adactinhotelapp.com/index.php-1,200,OK,Thread Group 1-1,text,true,,9804,616,1,1,https://adactinhotelapp.com/SearchHotel.php,311,0,0
+1754880629583,874,Search Hotel,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,8803,814,1,1,null,0,26296,584
+1754880655875,874,https://adactinhotelapp.com/SelectHotel.php,200,OK,Thread Group 1-1,text,true,,8803,814,1,1,https://adactinhotelapp.com/SelectHotel.php,873,0,584
+1754880656753,891,Select Hotel,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,13094,1103,1,1,null,0,14195,594
+1754880670946,891,https://adactinhotelapp.com/BookHotel.php,200,OK,Thread Group 1-1,text,true,,13094,1103,1,1,https://adactinhotelapp.com/BookHotel.php,889,0,594
+1754880671841,887,Logout,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,3945,562,1,1,null,0,9819,595
+1754880681658,887,https://adactinhotelapp.com/Logout.php,200,OK,Thread Group 1-1,text,true,,3945,562,1,1,https://adactinhotelapp.com/Logout.php,887,0,595

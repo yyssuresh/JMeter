@@ -1,0 +1,13 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1754844761732,1670,Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,5462,509,1,1,null,0,58,1363
+1754844761786,1670,https://adactinhotelapp.com/index.php,200,OK,Thread Group 1-1,text,true,,5462,509,1,1,https://adactinhotelapp.com/index.php,1666,0,1363
+1754844763476,1261,Login,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,15398,1244,1,1,null,0,14497,596
+1754844777971,1261,https://adactinhotelapp.com/index.php,200,OK,Thread Group 1-1,text,true,,15398,1244,1,1,https://adactinhotelapp.com/SearchHotel.php,956,0,596
+1754844777971,956,https://adactinhotelapp.com/index.php-0,302,Found,Thread Group 1-1,text,true,,5594,628,1,1,https://adactinhotelapp.com/index.php,956,0,596
+1754844778933,299,https://adactinhotelapp.com/index.php-1,200,OK,Thread Group 1-1,text,true,,9804,616,1,1,https://adactinhotelapp.com/SearchHotel.php,298,0,0
+1754844779233,882,Search Hotel,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,8803,814,1,1,null,0,26300,587
+1754844805533,882,https://adactinhotelapp.com/SelectHotel.php,200,OK,Thread Group 1-1,text,true,,8803,814,1,1,https://adactinhotelapp.com/SelectHotel.php,881,0,587
+1754844806417,875,Select Hotel,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,13094,1103,1,1,null,0,14192,584
+1754844820607,875,https://adactinhotelapp.com/BookHotel.php,200,OK,Thread Group 1-1,text,true,,13094,1103,1,1,https://adactinhotelapp.com/BookHotel.php,873,0,584
+1754844821485,871,Logout,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,3945,562,1,1,null,0,9819,581
+1754844831301,871,https://adactinhotelapp.com/Logout.php,200,OK,Thread Group 1-1,text,true,,3945,562,1,1,https://adactinhotelapp.com/Logout.php,871,0,581
